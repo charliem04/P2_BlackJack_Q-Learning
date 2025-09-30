@@ -1,0 +1,3 @@
+C:/Users/charl/OneDrive/Documents/College/Sophmore - Fall/CMPS 351/C++/PA2_C00513476/cmake-build-debug/CMakeFiles/untitled.dir
+C:/Users/charl/OneDrive/Documents/College/Sophmore - Fall/CMPS 351/C++/PA2_C00513476/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/charl/OneDrive/Documents/College/Sophmore - Fall/CMPS 351/C++/PA2_C00513476/cmake-build-debug/CMakeFiles/rebuild_cache.dir

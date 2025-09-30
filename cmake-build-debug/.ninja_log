@@ -1,0 +1,16 @@
+# ninja log v6
+13	1278	7516224989538782	CMakeFiles/untitled.dir/Blackjack.cpp.obj	cf98207eb4df9edf
+46	1513	7517802269715327	CMakeFiles/untitled.dir/Strategy.cpp.obj	b7b6150b27f844b8
+346	7251	7518541946309649	CMakeFiles/untitled.dir/main.cpp.obj	9a869f2df101bbf
+7253	8453	7518542015374451	untitled.exe	fa86ee8363b7c709
+40	794	7530716628517313	CMakeFiles/untitled.dir/Blackjack.cpp.obj	53ff5f87c4c445ca
+33	1183	7530716628450987	CMakeFiles/untitled.dir/Strategy.cpp.obj	c3688905b0af9f6
+26	1669	7530716628374606	CMakeFiles/untitled.dir/main.cpp.obj	d785fe526ed9b5a6
+1669	1926	7530716644810194	untitled.exe	fa86ee8363b7c709
+18	1167	7531514715954619	CMakeFiles/untitled.dir/Strategy.cpp.obj	c3688905b0af9f6
+10	1671	7531514715881376	CMakeFiles/untitled.dir/main.cpp.obj	d785fe526ed9b5a6
+1671	2283	7531514732486036	untitled.exe	fa86ee8363b7c709
+10	1744	7531514829582914	CMakeFiles/untitled.dir/main.cpp.obj	d785fe526ed9b5a6
+1745	1987	7531514846946573	untitled.exe	fa86ee8363b7c709
+91	3480	7535134039041122	CMakeFiles/untitled.dir/main.cpp.obj	d785fe526ed9b5a6
+3481	4047	7535134072923056	untitled.exe	fa86ee8363b7c709

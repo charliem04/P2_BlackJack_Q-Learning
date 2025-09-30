@@ -1,0 +1,24 @@
+With Usable Ace:
+PlayerHas: 14 15 16 17 18 19 20 21
+Dealer 1:   H  H  H  H  S  S  S  S
+Dealer 2:   H  H  H  H  H  S  S  S
+Dealer 3:   H  H  H  S  S  S  S  S
+Dealer 4:   H  H  H  H  S  S  S  S
+Dealer 5:   H  H  H  H  H  S  S  S
+Dealer 6:   H  H  H  H  H  S  S  S
+Dealer 7:   H  H  H  H  S  S  S  S
+Dealer 8:   H  H  H  H  H  S  S  S
+Dealer 9:   H  H  H  H  S  S  S  S
+Dealer 10:   H  H  H  H  S  S  S  S
+Without Usable Ace:
+PlayerHas: 14 15 16 17 18 19 20 21
+Dealer 1:   H  H  H  S  S  S  S  S
+Dealer 2:   H  H  S  S  S  S  S  S
+Dealer 3:   H  H  S  S  S  S  S  S
+Dealer 4:   H  S  S  S  S  S  S  S
+Dealer 5:   S  H  S  S  S  S  S  S
+Dealer 6:   S  S  S  S  S  S  S  S
+Dealer 7:   H  S  S  S  S  S  S  S
+Dealer 8:   H  S  S  S  S  S  S  S
+Dealer 9:   H  S  S  S  S  S  S  S
+Dealer 10:   H  S  S  S  S  S  S  S
